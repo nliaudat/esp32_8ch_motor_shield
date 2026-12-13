@@ -1,6 +1,6 @@
 # Wiring extensions
 
-The pins below come from the [floor-heating-controller](https://github.com/nliaudat/floor-heating-controller) board packages. Check them against your own configuration, and against the schematic, before wiring.
+The pins below come from the [floor-heating-controller](https://github.com/nliaudat/floor-heating-controller) board packages. Check them against your own configuration, and against the [EasyEDA project](https://pro.easyeda.com/editor#id=15bc77acaa4147fca2a36e92e8cc8681), before wiring.
 
 ## Pins used by the firmware
 
