@@ -1,6 +1,6 @@
 ## New version 1.3 : 
 ![alt text](https://github.com/nliaudat/esp32_8ch_motor_shield/blob/main/imgs/v1-3.png "1.3")
-* Compatible with HKL-5M03 or HKL-PM03, or with 5V version (HKL-5M05 or HKL-PM05)
+* Compatible with HLK-5M03 or HLK-PM03, or with 5V version (HLK-5M05 or HLK-PM05)
 * Compatible with 1000 or 900 mil ESP32 board width
 
 ## New version 1.4 : 
@@ -58,12 +58,12 @@
 **Remove of AC input :** 
 
 - That was dangerous 
-- The cost of HKL-5M was 3.8$ instead of 0.5$ for the new XL1509 module
+- The cost of HLK-5M was 3.8$ instead of 0.5$ for the new XL1509 module
 - 
 ![image](https://github.com/nliaudat/esp32_8ch_motor_shield/assets/6782613/23913669-8f33-4bfc-9dd1-bfa660681a80)
-- With XL1509 module, You can adjust power of motors between 3.3V to 37V (recommended max 12V as not tested)
+- With XL1509 module, You can adjust power of motors from 3.3V up to **12V maximum** (limit of the L9110S motor drivers)
 - Everybody has an old AC/DC 1A charger
-- JLCPCB was charging a lot of shipping with the wheight of HKL module
+- JLCPCB was charging a lot of shipping with the weight of HLK module
 - New DC power input : DC Power Receptacle 2mm 6.4mm + Screw terminal
 - 
 ![image](https://github.com/nliaudat/esp32_8ch_motor_shield/assets/6782613/d1569e20-54ec-4951-beca-4f328dd3e3a5)
