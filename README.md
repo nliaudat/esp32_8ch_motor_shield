@@ -37,7 +37,7 @@ This project has rules : open hardware and sources, but not open-bar :)
 ## Fabrication : 
 
 * PCB can be ordered with chips assembled at JLPCB for 13$/unit. (:warning: Old versions with an AC mains input are deprecated and unsafe: do not build them)
-* The new version use DC input only with usb-c up to 3A (or custom 5-12V input)
+* The new version use DC input only with usb-c up to 3A (or custom 5-12V input, 5V recommended)
 * ESP32-WROOM-32D devkit with 38 pins costs approx 3.8$ . The ESP32-C3 supermini approx 2.5$
 * Box is 3D printed
 
@@ -52,6 +52,8 @@ https://github.com/nliaudat/floor-heating-proportional-valve | need help !
 
 We tried to ease the steps to get you going to produce the Enclosure and order/assemble your Controller-Board. Please have a look at 
 the [`HOWTO get going`](./HOWTO_get_going_as_floor_heating_controller.md) documentation.
+
+See also: [board versions](./versions.md) | [ordering guide](./ordering.md) | [FAQ](./faq.md) | [wiring extensions](./wiring_extensions.md)
 
 ## PCB sharing
 * v61 on OSHWLab : https://oshwlab.com/nliaudat/floor_heatin_controller_v61

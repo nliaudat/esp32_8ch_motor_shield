@@ -2,7 +2,7 @@
 
 Before you are purchasing a given release of `esp32_8ch_motor_shield` controller
 board, please have a look inside the [`Images`](./imgs) folder. You
-should prefer to order the latest stable release-version (v59 or later). To allow
+should prefer to order the latest stable release-version (V61, see [board versions](./versions.md)). To allow
 generic cabling to valve actuators, the controller board did exchange
 the former RJ11 plugs in favor of screw terminals since
 [version 58](./imgs/v58_rev_1.49.jpg).
@@ -18,7 +18,7 @@ Have a look at the [`Boxing`](./box) directory. You will find 3D
 printable models (STL files), to print out working cases for supported
 `esp32_8ch_motor_shield` controllers.
 
-Just to give you an idea, the following pictures show the top and bottom cases suitable for version 57, which has RJ11 openings and does not match the screw terminals of version 58 and later. For version 60, see the [v60 case](./box/v60).
+Just to give you an idea, the following pictures show the top and bottom cases suitable for version 57, which has RJ11 openings and does not match the screw terminals of version 58 and later. For V61, see the community case in [box/v60](./box/v60).
 
 <img src="./box/box-V57rev-1.48/img/topCase3dModelwithWagoAndAntenna - real photo.jpg">
 <img src="./box/box-V57rev-1.48/img/bottomCase3dModel - model.png">
@@ -37,10 +37,9 @@ You may choose from the list of following supported valves to control your floor
   <img src="./imgs/Proportional_Valve.gif" height=380px>
   - Pricing: approx 8.8$ each
 
-- All DC valve from range 3V3 to 12V should work.
-  The motor voltage must match your valve, and how to set it depends on your board version: check the schematic of your [release](https://github.com/nliaudat/esp32_8ch_motor_shield/releases). Never exceed 12V.
-
-  :warning: The "5V jumper + 3.3V cutout" modification ([v1.4 picture](./imgs/v1-4.png)) applies to the old v1.4 board only. Do not apply it to later boards.
+- DC valves rated 3.3V or 5V should work. **Never use 12V motors or apply 12V to the motor outputs.**
+  By default the V61 motors run on 3.3V. Running them on 5V needs a board modification (cut the 3.3V link and connect the 5V input to the motor supply), discussed in [issue 84](https://github.com/nliaudat/esp32_8ch_motor_shield/issues/84) and [discussion 88](https://github.com/nliaudat/esp32_8ch_motor_shield/discussions/88).
+  :warning: After this modification the input voltage goes straight to the motor drivers: **power the board with 5V only.**
 
   As example, the "Equiva Model N" is a 3v3 valve that works
 
@@ -54,7 +53,7 @@ You may choose from the list of following supported valves to control your floor
 ## Order via JLPCB
 
 Before you can place an order, you have to register or login to your
-JLPCB account. Please consult the official JLPCB order guide:
+JLPCB account. Please read our [ordering guide](./ordering.md) and the official JLPCB order guide:
 [How to place an Order](https://jlcpcb.com/help/article/54-How-do-I-place-an-order).
 
 * The PCB can be ordered **with chips assembled** at JLPCB
@@ -64,15 +63,15 @@ JLPCB account. Please consult the official JLPCB order guide:
 
 ## Power
 
-:warning: **Use a board without mains input (v59 or later).** Older versions with an on-board AC (mains) power module are deprecated and unsafe: do not order or build them. Tape is not adequate mains insulation.
+:warning: **Use a board without mains input (V61).** Older versions with an on-board AC (mains) power module are deprecated and unsafe: do not order or build them. Tape is not adequate mains insulation.
 
 ### Board input
 
-* DC only: USB-C, or 5V to 12V DC
+* DC only: USB-C, or the 5-12V screw terminal. **5V is recommended** (12V makes the regulators run hot, and is not allowed after the 5V motor modification)
 * Any suitable certified AC/DC adapter can be used
 
 ### Motor outputs
 
-* L9110S drivers: **12V absolute limit for this project**
-* 800mA continuous current output capability per channel
-* peak current capability up to 2.0A
+* V61 uses TC118S drivers: 2.4V to 7.2V, up to 1.5A
+* Older boards use L9110S drivers, with much lower limits (6.5V, about 100mA)
+* Use 3.3V or 5V motors only

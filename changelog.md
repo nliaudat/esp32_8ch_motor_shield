@@ -47,7 +47,20 @@
 * The easyeda sources are not available anymore (more than 50 developpers has anounced and nobody make a public commit since 3 years)
 <img src="https://github.com/nliaudat/esp32_8ch_motor_shield/blob/main/imgs/screw_terminals.PNG">
 
-## New version v59 rev 1.35 : 
+## New version v61 rev 4.51 : 
+* Motor driver changes from L9110S to TC118S
+* :warning: IA/IB motor control is inverted: use the latest [firmware](https://github.com/nliaudat/floor-heating-controller/releases), or the motors run backwards
+* USB-C power input (up to 3A, about 0.5A needed). No more AC input
+* Motors can be 3.3V or 5V
+* AMS1117-3.3 powers the ESP32 board, separate from the motors
+* ESP32-C3 supermini footprint
+* 2 OneWire XH2.54-3P connectors
+* Smaller design
+* Files : [v61 release](https://github.com/nliaudat/esp32_8ch_motor_shield/releases/tag/v61)
+
+## Beta version v59 rev 1.35 : 
+
+:warning: Beta design, without release files. Its voltages do not apply to other versions, see [board versions](./versions.md).
 
 **Better BEMF :** 
 
@@ -61,7 +74,7 @@
 - The cost of HLK-5M was 3.8$ instead of 0.5$ for the new XL1509 module
 - 
 ![image](https://github.com/nliaudat/esp32_8ch_motor_shield/assets/6782613/23913669-8f33-4bfc-9dd1-bfa660681a80)
-- With XL1509 module, You can adjust power of motors from 3.3V up to **12V maximum** (limit of the L9110S motor drivers)
+- With XL1509 module, motor power was meant to be adjustable
 - Everybody has an old AC/DC 1A charger
 - JLCPCB was charging a lot of shipping with the weight of HLK module
 - New DC power input : DC Power Receptacle 2mm 6.4mm + Screw terminal
