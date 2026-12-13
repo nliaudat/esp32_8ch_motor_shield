@@ -44,6 +44,9 @@ This project has rules : open hardware and sources, but not open-bar :)
 ## Firmware : 
 * Floor heating : https://github.com/nliaudat/floor-heating-controller
 * Motor control : https://github.com/nliaudat/esphome-8-ch-motor-controller
+* [First start](./getting_started.md)
+* [ESPHome Builder example](https://github.com/nliaudat/floor-heating-controller/blob/main/esphomebuilder.yaml)
+* [Thermal performance indicators](https://github.com/nliaudat/floor-heating-controller/blob/main/docs/thermal_performance_indicators.md)
 
 ## The future is : DIY proportional valves | smart proportional actuator (TRV) with Esp-C3 mcu
 https://github.com/nliaudat/floor-heating-proportional-valve | need help !
@@ -58,6 +61,9 @@ See also: [board versions](./versions.md) | [ordering guide](./ordering.md) | [F
 ## PCB sharing
 * v61 on OSHWLab : https://oshwlab.com/nliaudat/floor_heatin_controller_v61
 * EasyEDA editor : https://pro.easyeda.com/editor#id=15bc77acaa4147fca2a36e92e8cc8681
+
+## Contributing
+See [CONTRIBUTING](./CONTRIBUTING.md).
 
 ## Licence: 
 * Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC-BY-NC-SA)

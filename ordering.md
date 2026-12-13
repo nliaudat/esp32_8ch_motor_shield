@@ -30,4 +30,4 @@ These are footprints and holes, not assembled parts. You can ignore the warning.
 
 ## 5. After delivery
 
-Flash the latest [firmware](https://github.com/nliaudat/floor-heating-controller) and check [power](./power.md) before connecting valves.
+Check [power](./power.md), then follow [first start](./getting_started.md).
