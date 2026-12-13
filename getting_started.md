@@ -24,6 +24,7 @@ In your configuration, check:
 * Detach the ESP32 board from the shield and connect it by USB
 * Press the boot button for 2-3 seconds before the serial connection initializes
 * Run `esphome run config.yaml` (or install from ESPHome Builder)
+* Unplug the USB cable, put the ESP32 back on the shield while everything is unpowered, then power the shield (see [power](./power.md))
 
 Later updates go over Wi-Fi. After an OTA update, press the EN (reset) button to run the new firmware.
 
