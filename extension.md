@@ -1,4 +1,4 @@
-There are 7 free pins available to add custom sensors
+There are 7 free pins available to add custom sensors (see also [wiring extensions](./wiring_extensions.md))
 
 ![Capture](https://user-images.githubusercontent.com/6782613/140762306-2e18a005-80c9-4be4-b802-84a079bb903c.PNG)
 
